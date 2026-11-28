@@ -1,0 +1,2 @@
+exp_id,model,imgsz,epochs,mAP50_95,mAP50,cpu_p50_ms,sure_dk
+e005_baseline,yolo11n.pt,640,30,0.1635,0.2909,102.95,70.55
