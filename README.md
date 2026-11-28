@@ -1,3 +1,5 @@
+**Türkçe** | [English](README.en.md)
+
 # Drone Görüntülerinde Küçük Nesne Tespiti ve Hata Analizi (VisDrone2019-DET)
 
 Drone görüntülerinde nesnelerin büyük çoğunluğu çok küçüktür ve yoğun sahnelerde iç içe geçer. Bu projede standart bir `yolo11n` (`imgsz=640`) baseline'ının neden ve nerede başarısız olduğu **sayısal hata analiziyle** kanıtlanmış; veri sızıntısı denetimi, sıfırdan ön işleme doğrulaması, `IoU → GIoU → CIoU` kayıp analizi ve `PyTorch → ONNX` CPU dağıtım kıyası tek bir tekrarlanabilir boru hattında toplanmıştır.
