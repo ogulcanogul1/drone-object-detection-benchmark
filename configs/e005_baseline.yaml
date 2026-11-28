@@ -1,0 +1,10 @@
+exp_id: e005_baseline
+model: yolo11n.pt
+imgsz: 640
+epochs: 30
+patience: 5       # Early stopping: 5 epoch üst üste iyileşme olmazsa eğitimi durdurur
+save_period: 5    # Her 5 epoch'ta bir ara ağırlık (checkpoint) kaydeder
+batch: 16
+seed: 0
+amp: true
+workers: 2
