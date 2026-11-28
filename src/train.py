@@ -161,7 +161,7 @@ def main() -> None:
     epochs = 1 if args.smoke else cfg["epochs"]
     imgsz = 320 if args.smoke else cfg["imgsz"]
     workers = 0 if device == "cpu" else cfg["workers"]
-    fraction = 0.01 if args.smoke else 1.0  # Duman testinde yalnız %1 veri kullanılır
+    fraction = 0.01 if args.smoke else cfg.get("fraction", 1.0)  # Duman testinde yalnız %1 veri kullanılır
 
     local_w = project_root / "weights" / cfg["model"]
     model_path = str(local_w) if local_w.exists() else cfg["model"]
@@ -177,6 +177,7 @@ def main() -> None:
         batch=cfg["batch"],
         seed=cfg["seed"],
         amp=False if device == "cpu" else cfg["amp"],
+        cls=cfg.get("cls", 0.5),                # Sınıf kayıp ağırlığı (varsayılan 0.5)
         workers=workers,
         fraction=fraction,
         device=device,

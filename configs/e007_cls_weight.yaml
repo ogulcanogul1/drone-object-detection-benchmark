@@ -1,0 +1,12 @@
+exp_id: e007_cls_weight
+model: yolo11n.pt
+imgsz: 640
+epochs: 15
+patience: 5
+save_period: 5
+batch: 16
+seed: 0
+amp: true
+workers: 2
+fraction: 0.3     # Hızlı ablation için train verisinin %30'u
+cls: 1.5          # Nadir sınıflar için sınıf kayıp ağırlığını 0.5 -> 1.5 artır
